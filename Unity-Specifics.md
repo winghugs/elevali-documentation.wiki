@@ -39,3 +39,21 @@ The packed maps are specifically configured to use the "Unity HD Render Pipeline
 
 ### Eyes
 The pupils/black of the eyes are on the Body material and the iris/scelera of the eyes is done in it's own material. The eyes use a fade transparency render to get the gradual effect while still keeping the mesh malleable with blendshapes and achieving the reflective quality that the Ele'vali eyes have - the only way to make the fade transparency work is by having the pupils and irises on different materials. Please consider this when texturing.
+
+## Gestures, Toggles, and Menu - VRCFury
+For ease of editing and usage, this avatar uses VRCFury to control toggles as well as adding the gesture FX layer. For all gesture parameters and menus, you can find the Gestures object which shows both the parameters and FX controller that the gestures use - editing that FX controller is just for gestures so you won't need to do much guesswork.
+
+### Creating a custom gesture
+If you don't use facetracking and want to create a gesture of your own using the facetracking blendshapes you can do this pretty easily with VRCFury's record feature protecting you from messing up your animator:
+1. Add a new VRCFury toggle anywhere (this will be removed later)
+2. Be sure that the Animation window is open and focused
+3. On the Toggle item, click Add and then Animation.
+4. Click record and find a place to put your animation for the gesture (there is an animations>gestures folder in the Ele'vali main folder)
+5. Click on "Body" and adjust the blend shapes until it makes the gesture you want
+6. Click the red record button to stop recording.
+7. In the "Gestures" object, click on the FX layer to open it.
+8. Pick a gesture in right or left hand, and then select the gesture you want to change, eg. Fist on the left hand.
+9. Under "Motion" place your new animation.
+
+### Body toggles
+For each body customization toggle, you can find the associated menu item under the BodyToggles object. If you don't want a specific toggle, feel free to set the associated blendshape in the Body mesh, and delete the toggle you don't need.
