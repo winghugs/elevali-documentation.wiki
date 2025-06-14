@@ -1,1 +1,1 @@
-PLACEHOLDER
+Welcome to the Ele'vali wiki!
