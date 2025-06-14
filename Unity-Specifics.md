@@ -10,15 +10,15 @@ After importing your FBX, you can set the FBX up to match the default Ele'vali b
 4. Click "Configure"
 
 By default, Unity doesn't quite set everything up automatically. We will also want to clamp the eye bones so that they don't rotate too much in-game when using something like eye tracking:
-5. Make sure the Chest bone is under chest
-6. Remove the references to the Toe bones (set to none)
-7. Remove the references for the Jaw bone (set to none)
-8. Click Apply
-9. Click on Muscles and Settings
-10. Open up "Head" and ten the four listed "Eye" bones
-11. For both Eye Down-Up listings, set the minimum to -5 and maximum 7.5
-12. For both Eye In-Out listings, set the minimum to -10 and maximum to 10
-13. Click Apply and then Done
+1. Make sure the Chest bone is under chest
+2. Remove the references to the Toe bones (set to none)
+3. Remove the references for the Jaw bone (set to none)
+4. Click Apply
+5. Click on Muscles and Settings
+6. Open up "Head" and ten the four listed "Eye" bones
+7. For both Eye Down-Up listings, set the minimum to -5 and maximum 7.5
+8. For both Eye In-Out listings, set the minimum to -10 and maximum to 10
+9. Click Apply and then Done
 
 ## Troubleshooting Armature Import Issues
 If you find that your armature is messed up in-game, you may need to redo the FBX import settings. The easiest way to do this is:
