@@ -2,7 +2,7 @@
 
 You should be able to overwrite any of the FBX files as long as you don't make significant changes to the core armature, which will save the default FBX settings.
 
-## Importing from scratch
+### Importing from scratch
 After importing your FBX, you can set the FBX up to match the default Ele'vali by doing the following:
 1. Under Import Settings in Model, make sure Read/Write is checked.
 2. If you use fluff, uncheck "Legacy Blend Shape Normals" and then set "Normals" to "Import" and "Blend Shape Normals" to "None"
@@ -20,7 +20,7 @@ By default, Unity doesn't quite set everything up automatically. We will also wa
 8. For both Eye In-Out listings, set the minimum to -10 and maximum to 10
 9. Click Apply and then Done
 
-## Troubleshooting Armature Import Issues
+### Troubleshooting Armature Import Issues
 If you find that your armature is messed up in-game, you may need to redo the FBX import settings. The easiest way to do this is:
 1. Click on your FBX in the assets folder (default is under Elevali > FBX)
 2. Click "Rig"
@@ -28,3 +28,14 @@ If you find that your armature is messed up in-game, you may need to redo the FB
 4. Switch the Avatar Definition dropdown from "Create From This Model" to "Copy From Other Avatar"
 5. Do not select a source, and just hit "Apply"
 6. Switch the dropdown back to "Create From This Model" and then follow the instructions for importing from scratch.
+
+## Material/Texture Specifics
+I would really recommend using the defaults provided in the base Unity package for the materials and just overwrite the texture files if you're doing a re-texture.
+
+I would also recommend setting up your materials by dragging them into the material slots on the inspector when you select "Body" from the left dropdown, otherwise you'll have a rough time with the eyes.
+
+### Maps
+The packed maps are specifically configured to use the "Unity HD Render Pipeline (Metallic Standard)" preset in Substance Painter. Ambient Occlusion is on the green channel, Metallic is red, Smoothness is Alpha. Ambient Occlussion is only used on the body, and is static. If you do plan on using realistic shading, I would recommend baking a more aggressive AO in Blender or SubstancePainter.
+
+### Eyes
+The pupils/black of the eyes are on the Body material and the iris/scelera of the eyes is done in it's own material. The eyes use a fade transparency render to get the gradual effect while still keeping the mesh malleable with blendshapes and achieving the reflective quality that the Ele'vali eyes have - the only way to make the fade transparency work is by having the pupils and irises on different materials. Please consider this when texturing.
