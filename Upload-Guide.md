@@ -1,4 +1,4 @@
-## Prepping the Project
+### Prepping the Project
 The Ele'vali requires some packages to function properly. Poiyomi and VRCFury are required, with GoGoLoco and VRCFT available as well should you want face tracking or GoGoLoco installed.
 
 For simplicity, I would heavily recommend using the [VRChat Creator Companion](https://vcc.docs.vrchat.com/) to import everything. It reduces a lot of issues. If you're using Linux, I would recommend [ALCOM](https://vrc-get.anatawa12.com/en/alcom/) [(AUR Link)](https://aur.archlinux.org/packages/alcom-bin)
@@ -14,4 +14,6 @@ You can add all of the following repositories to make it easier - you will need 
 You can add each repository to the Creator Companion or ALCOM directly so that you don't have to worry about updates.
 
 After those are all installed, feel free to import the Unity package.
+
+### Uploading
 If you do not want face tracking, remove the "VRCFury - Face Tracking..." prefab, and if you do not want GoGoLoco - go ahead and remove that as well. Keep everything else intact, and you should be good to upload once you've made your changes.
