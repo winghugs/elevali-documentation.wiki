@@ -13,4 +13,5 @@ You can add all of the following repositories to make it easier - you will need 
 
 You can add each repository to the Creator Companion or ALCOM directly so that you don't have to worry about updates.
 
-After those are all installed, feel free to import the Unity package. Everything should be set up from there!
+After those are all installed, feel free to import the Unity package.
+If you do not want face tracking, remove the "VRCFury - Face Tracking..." prefab, and if you do not want GoGoLoco - go ahead and remove that as well. Keep everything else intact, and you should be good to upload once you've made your changes.
