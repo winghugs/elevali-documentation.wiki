@@ -16,3 +16,5 @@ You can technically edit blendshapes with the fluff (after it is joined) - howev
 4. The new shape key should be called "Surface Deform" - just rename it to the exact same name as is on the body mesh.
 
 You may need to correct some shape keys, specifically regarding the ears and shoulders, should the surface deform pick up fluff it's not supposed to.
+
+_If you are a creator looking to create something specific for the Ele'vali and need new fluff generated, please feel free to reach out to me and I'll see if I can generate something for you._
