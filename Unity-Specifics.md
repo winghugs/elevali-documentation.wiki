@@ -18,7 +18,8 @@ By default, Unity doesn't quite set everything up automatically. We will also wa
 6. Open up "Head" and ten the four listed "Eye" bones
 7. For both Eye Down-Up listings, set the minimum to -5 and maximum 7.5
 8. For both Eye In-Out listings, set the minimum to -10 and maximum to 10
-9. Click Apply and then Done
+9. (Optional, recommend for Slime users) For each Leg, click on "Foot Twist In-Out," set the minimum to -15 and maximum to 15.
+11. Click Apply and then Done
 
 ### Troubleshooting Armature Import Issues
 If you find that your armature is messed up in-game, you may need to redo the FBX import settings. The easiest way to do this is:
