@@ -11,7 +11,7 @@ REQUIRED:
 * VRCFury - https://vcc.vrcfury.com/
 
 REQUIRED FOR FACE TRACKING ONLY:
-* VRCFT - Jerry's Templates (for face tracking) - https://adjerry91.github.io/VRCFaceTracking-Templates/index.json
+* VRCFT - Jerry's Templates - https://adjerry91.github.io/VRCFaceTracking-Templates/index.json
 
 OPTIONAL:
 * GoGoLoco - https://spokeek.github.io/goloco/index.json
