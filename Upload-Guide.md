@@ -15,8 +15,8 @@ REQUIRED FOR FACE TRACKING ONLY:
 
 OPTIONAL:
 * GoGoLoco - https://spokeek.github.io/goloco/index.json
-* Avatars 3.0 Manager (if you want to test pattern colors ingame)
-* Av3Emulator (if you want to test pattern colors ingame)
+* Avatars 3.0 Manager (if you want to test pattern colors in editor)
+* Av3Emulator (if you want to test pattern colors in editor)
 * (Linux) Linux VRChat SDK Patch - https://befuddledlabs.github.io/LinuxVRChatSDKPatch/index.json
 
 You can add each repository to the Creator Companion or ALCOM directly so that you don't have to worry about updates.
@@ -25,3 +25,5 @@ After those are all installed, feel free to import the Unity package.
 
 ### Uploading
 If you do not want face tracking, remove the "VRCFury - Face Tracking..." prefab, and if you do not want GoGoLoco - go ahead and remove that as well. Keep everything else intact, and you should be good to upload once you've made your changes.
+
+I would highly recommend checking out the [Customizable Patterns Systems](https://github.com/winghugs/elevali-documentation/wiki/Customizable-Patterns-System) for easy customization.
