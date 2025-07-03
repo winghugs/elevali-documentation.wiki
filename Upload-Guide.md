@@ -4,6 +4,7 @@ The Ele'vali requires some packages to function properly. Poiyomi and VRCFury ar
 For simplicity, I would heavily recommend using the [VRChat Creator Companion](https://vcc.docs.vrchat.com/) to import everything. It reduces a lot of issues. If you're using Linux, I would recommend [ALCOM](https://vrc-get.anatawa12.com/en/alcom/) [(AUR Link)](https://aur.archlinux.org/packages/alcom-bin)
 
 You can add all of the following repositories to make it easier - you will need the following:
+
 REQUIRED:
 * VRChat SDK Base/Avatars (comes with VCC)
 * Poiyomi Toon Shader - https://poiyomi.github.io/vpm/index.json
