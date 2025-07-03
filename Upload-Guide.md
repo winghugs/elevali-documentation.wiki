@@ -10,9 +10,11 @@ REQUIRED:
 * Poiyomi Toon Shader - https://poiyomi.github.io/vpm/index.json
 * VRCFury - https://vcc.vrcfury.com/
 
+REQUIRED FOR FACE TRACKING ONLY:
+* VRCFT - Jerry's Templates (for face tracking) - https://adjerry91.github.io/VRCFaceTracking-Templates/index.json
+
 OPTIONAL:
 * GoGoLoco - https://spokeek.github.io/goloco/index.json
-* VRCFT - Jerry's Templates (for face tracking) - https://adjerry91.github.io/VRCFaceTracking-Templates/index.json
 * Avatars 3.0 Manager (if you want to test pattern colors ingame)
 * Av3Emulator (if you want to test pattern colors ingame)
 * (Linux) Linux VRChat SDK Patch - https://befuddledlabs.github.io/LinuxVRChatSDKPatch/index.json
