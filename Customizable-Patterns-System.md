@@ -63,3 +63,9 @@ AFTER
 
 Do this for each decal and you should be good to go. **Adjusting the defaults here does not change it in the Unity preview, but will change it in the avatar emulator, so click play to see your changes.**
 
+### Setting static patterns
+If you want to adjust the patterns and keep them set without the ability to change them in-game, follow the above guide - but instead of adjusting defaults, you'll want to make the adjustments in the materials themselves. To do this, click on Body in the prefab, and head back to the material list on the bottom. Unlock the materials, and in the Color and Normals section, you can use the Color Adjust menu to adjust your base color - the sliders that would normally be in-game have a green A next to them. You can make the same adjustment in the Decals section.
+
+For each item with the A next to it, right click the item name and uncheck Animated - this is optional but will make your avatar slightly more efficient.
+
+Once you've dialed in your colors, be sure to lock in the materials. **You will also need to delete the ColorCustomizationMenus if you kept the values animated or none of your defaults will apply ingame.**
